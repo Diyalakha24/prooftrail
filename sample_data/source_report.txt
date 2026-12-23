@@ -1,0 +1,8 @@
+Greenfield Cafe quarterly report (fictional example data).
+
+Revenue for the quarter was R240,000.
+Coffee sales increased by 15% compared with the previous quarter.
+The cafe opened a second branch in Umhlanga in August.
+Customers rated service 4.6 out of 5 in the feedback survey.
+The most common complaint was limited parking.
+The cafe does not offer delivery.
